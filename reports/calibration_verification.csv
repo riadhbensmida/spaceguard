@@ -1,0 +1,9 @@
+check,result
+Outer calibration folds are group-disjoint,PASS
+Outer calibration folds cover training rows exactly once,PASS
+Inner folds are group-disjoint within outer-training partitions,PASS
+Inner OOF covers each outer-training row exactly once,PASS
+Outer-validation rows excluded from base-model fitting,PASS
+Outer-validation labels excluded from calibrator fitting,PASS
+Calibrators fitted only on inner OOF from outer-training rows,PASS
+No holdout rows enter calibration fitting or validation,PASS
